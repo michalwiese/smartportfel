@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Dark editorial fintech theme – warm amber accent */
+    --background: 30 12% 7%;
+    --foreground: 36 30% 96%;
+
+    --card: 30 10% 10%;
+    --card-foreground: 36 30% 96%;
+
+    --primary: 38 92% 60%;
+    --primary-foreground: 30 30% 10%;
+
+    --secondary: 30 8% 16%;
+    --secondary-foreground: 36 30% 96%;
+
+    --muted: 30 8% 14%;
+    --muted-foreground: 36 10% 65%;
+
+    --accent: 38 92% 60%;
+    --accent-foreground: 30 30% 10%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --success: 142 50% 50%;
+    --success-foreground: 0 0% 98%;
+
+    --border: 30 8% 18%;
+    --input: 30 8% 18%;
+    --ring: 38 92% 60%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    font-feature-settings: 'ss01', 'cv11';
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background-image:
+      radial-gradient(circle at 15% 10%, hsl(38 92% 60% / 0.04), transparent 50%),
+      radial-gradient(circle at 85% 90%, hsl(38 92% 60% / 0.03), transparent 50%);
+    min-height: 100vh;
+  }
+  h1, h2, h3 {
+    @apply font-display tracking-tight;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+    @apply font-mono;
+  }
+}
